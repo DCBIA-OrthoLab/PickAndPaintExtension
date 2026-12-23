@@ -105,7 +105,7 @@ class PickAndPaintWidget(ScriptedLoadableModuleWidget):
         self.surfaceDeplacementCheckBox.connect(
             'stateChanged(int)', self.onSurfaceDeplacementStateChanged)
         self.landmarkComboBox.connect(
-            'currentIndexChanged(QString)', self.onLandmarkComboBoxChanged)
+            'currentIndexChanged(int)', self.onLandmarkComboBoxChanged)
         self.radiusDefinitionWidget.connect(
             'valueChanged(double)', self.onRadiusValueChanged)
         self.propagationInputComboBox.connect(
